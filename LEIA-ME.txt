@@ -1,0 +1,20 @@
+MINHA ROTINA - como publicar e instalar no celular
+
+1. No GitHub, crie um repositório PÚBLICO (ex.: minha-rotina).
+2. Envie todos os arquivos desta pasta para a raiz do repositório
+   (Add file > Upload files, arraste tudo, Commit).
+3. Em Settings > Pages, escolha Branch: main e pasta: / (root). Salve.
+4. Espere 1 a 2 minutos. O site fica em:
+   https://SEU-USUARIO.github.io/minha-rotina/
+5. No celular:
+   - Android (Chrome): menu ⋮ > Instalar app.
+   - iPhone (Safari): Compartilhar > Adicionar à Tela de Início.
+
+Voz: funciona no Chrome/Edge (Android e computador). Na primeira vez o
+navegador pede permissão do microfone. No iPhone o suporte é limitado.
+
+Ao mudar qualquer arquivo depois, troque 'rotina-v1' por 'rotina-v2' em sw.js
+para o celular baixar a versão nova.
+
+As tarefas e a conta ficam salvas só no aparelho (não sincronizam entre
+celular e computador).
